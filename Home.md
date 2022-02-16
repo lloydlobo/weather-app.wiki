@@ -126,16 +126,16 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 ## Getting Started
 Watch the **magic unfold** as the background images change to the location you search.    
 
-1. Edit it on CodePen &nbsp;👉 &nbsp; https://codepen.io/lloydlobo/pen/NWwgxBp &nbsp;[⌨️](https://codepen.io/lloydlobo/pen/PoOpwJm) &nbsp;<sub>🔵</sub>
+1. Edit it on CodePen &nbsp;👉 &nbsp; https://codepen.io/lloydlobo/pen/NWwgxBp &nbsp;[⌨️](https://codepen.io/lloydlobo/pen/PoOpwJm) &nbsp;🔵
 2. Check it out here &nbsp;👉 &nbsp; https://app.lloydlobo.com/weather &nbsp;[📱](https://app.lloydlobo.com/weather)
 
 ## How It Works 
 
-### Programming Languages Used &nbsp;<sub>🔵</sub>
+### Programming Languages Used &nbsp;🔵
 - Under the hood, the Weather App uses HTML, CSS, and JavaScript. 
 - Delivers real-time weather conditions with beautiful visuals.
 
-### API &nbsp;<sub>🔵</sub>
+### API &nbsp;🔵
 <ul>
   <li>The API used to fetch weather details is from the awesome <a target="_blank" href="https//openweathermap.org/">Open Weather Map</a>.</li>
   <li>Check the Open Weather Map's <a target="_blank" href="https://openweathermap.org/api">API Docs</a> for more details.</li>
